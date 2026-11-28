@@ -53,3 +53,9 @@ Indexes are cached outside the repository. The tool does not rewrite source file
 - Python files without a recognized Python project manifest are not automatically discovered by the tool.
 
 This is not a security audit. It does not assess authorization correctness, contract vulnerabilities, cryptography, dependency CVEs, secrets, or runtime behavior. It does not replace the repository's existing tests, threat-model review, dependency review, or live evidence requirements.
+
+## Initial scan baseline — 2026-11-28
+
+The completed scan is [Architecture Audit run #46113610445](https://github.com/rudimentall1/verigate-portaldot/actions/runs/46113610445). The analyzer returned exit code `1` with **1 diagnostic**, `wide-directory`: `scripts/` (35 entries). Solidity contracts were not scanned; this is not a guard or bridge security audit.
+
+The JSON report and indexer stderr are available in [artifact 15250348574](https://github.com/rudimentall1/verigate-portaldot/actions/runs/46113610445/artifacts/15250348574), retained for 14 days. No application source was changed and no diagnostic was suppressed. Keep this as a dated snapshot, not as a claim about later commits.
